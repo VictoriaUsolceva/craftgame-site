@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraftGame — интернет-магазин настольных игр</title>
+  <meta name="description" content="Авторские и популярные настольные игры для компании, семьи и вечеринок с быстрой доставкой.">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.io">
+  <meta property="og:title" content="CraftGame — интернет-магазин настольных игр">
+  <meta property="og:description" content="Подберем идеальную настольную игру для вашей компании или в подарок. Подарочные наборы и подписка на новинки.">
+  <meta property="og:image" content="https://github.io">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CraftGame — интернет-магазин настольных игр">
+  <meta name="twitter:description" content="Подберем идеальную настольную игру для вашей компании или в подарок.">
+  <meta name="twitter:image" content="https://github.io">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Сюда вставить код счетчика Яндекс.Метрики -->
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">CraftGame</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="#catalog" class="nav__link">Каталог</a></li>
+          <li><a href="article.html" class="nav__link">Блог</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+74950000000" class="btn btn--outline header__phone">+7 (495) 000-00-00</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран (Hero) -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Настольные игры, которые объединяют за одним столом</h1>
+        <p class="hero__subtitle">От быстрых пати-геймов до глубоких стратегий. Поможем выбрать игру под настроение и состав вашей компании за 5 минут.</p>
+        <div class="hero__actions">
+          <a href="#catalog" class="btn btn--primary">Смотреть каталог</a>
+          <a href="#order-section" class="btn btn--secondary">Подобрать игру</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог и сравнение тарифов -->
+    <section id="catalog" class="catalog">
+      <div class="container">
+        <h2 class="section-title">Хиты продаж</h2>
+        <div class="cards-grid">
+          <!-- Карточка 1 -->
+          <article class="card">
+            <div class="card__image">
+              <svg width="100%" height="200" viewBox="0 0 320 200" xmlns="http://w3.org" role="img" aria-label="Иллюстрация игры Хроники Эльдории">
+                <rect width="320" height="200" fill="#2d3748"/>
+                <polygon points="160,35 215,135 105,135" fill="#ed8936"/>
+                <circle cx="160" cy="110" r="18" fill="#fbd38d"/>
+                <text x="50%" y="175" fill="#e2e8f0" font-family="sans-serif" font-size="14" text-anchor="middle">Стратегия • 2–4 игрока</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Хроники Эльдории</h3>
+              <p class="card__desc">Эпическая фэнтези-стратегия с контролем территорий, прокачкой героев и асимметричными фракциями.</p>
+              <div class="card__footer">
+                <span class="card__price">4 490 ₽</span>
+                <a href="#order-section" class="btn btn--primary btn--sm" data-game="Хроники Эльдории">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="card">
+            <div class="card__image">
+              <svg width="100%" height="200" viewBox="0 0 320 200" xmlns="http://w3.org" role="img" aria-label="Иллюстрация игры Космос: Перезагрузка">
+                <rect width="320" height="200" fill="#1a202c"/>
+                <circle cx="160" cy="95" r="45" fill="#4299e1"/>
+                <ellipse cx="160" cy="95" rx="75" ry="18" fill="none" stroke="#90cdf4" stroke-width="4" transform="rotate(-15 160 95)"/>
+                <text x="50%" y="175" fill="#e2e8f0" font-family="sans-serif" font-size="14" text-anchor="middle">Еврогейм • 1–5 игроков</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Космос: Перезагрузка</h3>
+              <p class="card__desc">Экономическая игра о колонизации экзопланет. Стройте орбитальные станции и управляйте ресурсами.</p>
+              <div class="card__footer">
+                <span class="card__price">3 890 ₽</span>
+                <a href="#order-section" class="btn btn--primary btn--sm" data-game="Космос: Перезагрузка">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="card">
+            <div class="card__image">
+              <svg width="100%" height="200" viewBox="0 0 320 200" xmlns="http://w3.org" role="img" aria-label="Иллюстрация игры Тайный сигнал">
+                <rect width="320" height="200" fill="#285e61"/>
+                <rect x="115" y="45" width="90" height="90" rx="16" fill="#38b2ac"/>
+                <circle cx="140" cy="70" r="8" fill="#ffffff"/>
+                <circle cx="180" cy="70" r="8" fill="#ffffff"/>
+                <circle cx="160" cy="90" r="8" fill="#ffffff"/>
+                <circle cx="140" cy="110" r="8" fill="#ffffff"/>
+                <circle cx="180" cy="110" r="8" fill="#ffffff"/>
+                <text x="50%" y="175" fill="#e6fffa" font-family="sans-serif" font-size="14" text-anchor="middle">Вечеринка • 4–12 игроков</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Тайный сигнал</h3>
+              <p class="card__desc">Динамичная игра на ассоциации и блеф для большой компании. Правила объясняются за две минуты.</p>
+              <div class="card__footer">
+                <span class="card__price">1 990 ₽</span>
+                <a href="#order-section" class="btn btn--primary btn--sm" data-game="Тайный сигнал">Заказать</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Таблица сравнения тарифов/наборов -->
+        <div class="pricing">
+          <h2 class="section-title">Готовые игровые наборы</h2>
+          <div class="table-wrapper">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Параметры набора</th>
+                  <th>Стартовый</th>
+                  <th>Компания</th>
+                  <th>Гик-бокс</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Количество игр в коробке</td>
+                  <td>1 базовая игра</td>
+                  <td>2 игры (хит + пати-гейм)</td>
+                  <td>3 игры + эксклюзивное дополнение</td>
+                </tr>
+                <tr>
+                  <td>Протекторы для карт</td>
+                  <td>Нет</td>
+                  <td>100 шт. в комплекте</td>
+                  <td>Полный комплект на все карты</td>
+                </tr>
+                <tr>
+                  <td>Органайзер и мешочки</td>
+                  <td>Стандартный ложемент</td>
+                  <td>Бархатный мешочек для жетонов</td>
+                  <td>Деревянный органайзер</td>
+                </tr>
+                <tr>
+                  <td>Доставка по РФ</td>
+                  <td>350 ₽</td>
+                  <td>Бесплатно</td>
+                  <td>Бесплатно курьером до двери</td>
+                </tr>
+                <tr>
+                  <td>Стоимость набора</td>
+                  <td><strong>2 490 ₽</strong></td>
+                  <td><strong>5 490 ₽</strong></td>
+                  <td><strong>9 990 ₽</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма заявки на подбор игры -->
+    <section id="order-section" class="order">
+      <div class="container">
+        <div class="order__box">
+          <h2 class="section-title">Не знаете, что выбрать?</h2>
+          <p class="order__desc">Оставьте заявку, и наш игровед подберет 3 варианта под ваш бюджет и компанию.</p>
+          <form id="order-form" class="form">
+            <div class="form__group">
+              <label for="order-name" class="form__label">Ваше имя *</label>
+              <input type="text" id="order-name" name="name" class="form__input" placeholder="Иван" required>
+            </div>
+            <div class="form__group">
+              <label for="order-phone" class="form__label">Телефон *</label>
+              <input type="tel" id="order-phone" name="phone" class="form__input" placeholder="+7 (999) 123-45-67" required>
+            </div>
+            <div class="form__group">
+              <label for="order-comment" class="form__label">Комментарий (сколько игроков, для кого игра)</label>
+              <textarea id="order-comment" name="comment" class="form__textarea" rows="3" placeholder="Например: ищем игру в подарок другу, любим детективы..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал (Footer) -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <a href="index.html" class="logo logo--light">CraftGame</a>
+        <p class="footer__copy">© 2026 CraftGame. Учебный проект магазина настольных игр.</p>
+        <div class="socials">
+          <a href="https://vk.com" target="_blank" rel="noopener noreferrer" class="socials__link">ВКонтакте</a>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="socials__link">Telegram</a>
+        </div>
+      </div>
+
+      <div class="footer__subscribe">
+        <h3 class="footer__title">Скидка 10% за подписку на новинки</h3>
+        <form id="subscribe-form" class="subscribe-form">
+          <div class="subscribe-form__row">
+            <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
+            <input type="email" name="email" class="form__input" placeholder="Ваш E-mail" required>
+          </div>
+          <label class="checkbox-label">
+            <input type="checkbox" id="pdn-checkbox" required>
+            <span>Я согласен на обработку персональных данных</span>
+          </label>
+          <button type="submit" id="subscribe-btn" class="btn btn--primary" disabled>Подписаться</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
