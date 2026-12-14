@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог настольных игр — CraftGame</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">CraftGame</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="catalog.html" class="nav__link nav__link--active">Каталог</a></li>
+          <li><a href="article.html" class="nav__link">Блог</a></li>
+        </ul>
+      </nav>
+      <span class="header__phone">+7 (495) 000-00-00</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog">
+      <div class="container">
+        <h1 class="hero__title" style="text-align:left; margin-bottom:12px;">Каталог настольных игр</h1>
+        <p class="hero__subtitle" style="text-align:left; margin-bottom:24px;">Выберите жанр или размер компании — поможем оформить заказ.</p>
+
+        <div style="display:flex; gap:4px; margin-bottom:20px;">
+          <button type="button" class="filter-btn" data-filter="all" style="padding:2px 6px; font-size:11px;">Все игры (6)</button>
+          <button type="button" class="filter-btn" data-filter="party" style="padding:2px 6px; font-size:11px;">Для вечеринки</button>
+          <button type="button" class="filter-btn" data-filter="strategy" style="padding:2px 6px; font-size:11px;">Стратегии</button>
+          <button type="button" class="filter-btn" data-filter="coop" style="padding:2px 6px; font-size:11px;">Кооперативные</button>
+        </div>
+
+        <div class="cards-grid" id="catalog-grid">
+          <article class="card" data-category="strategy">
+            <div class="card__image">
+              <img src="https://placehold.co/1200x600/2b6cb0/ffffff?text=Eldoria">
+            </div>
+            <div class="card__body">
+              <span style="font-size:11px; color:#a0aec0;">Стратегия • 2–4 игрока • 60 мин</span>
+              <h2 class="card__title">Хроники Эльдории</h2>
+              <p class="card__desc">Эпическая фэнтези-стратегия с контролем территорий, прокачкой героев и асимметричными фракциями.</p>
+              <div class="card__footer">
+                <span class="card__price">4 490 ₽</span>
+                <a href="#quick-order" class="btn btn--primary btn--sm" data-game="Хроники Эльдории">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="strategy">
+            <div class="card__image">
+              <img src="https://placehold.co/1200x600/2c5282/ffffff?text=Cosmos">
+            </div>
+            <div class="card__body">
+              <span style="font-size:11px; color:#a0aec0;">Еврогейм • 1–5 игроков • 50 мин</span>
+              <h2 class="card__title">Космос: Перезагрузка</h2>
+              <p class="card__desc">Экономическая игра о колонизации экзопланет. Стройте орбитальные станции и управляйте ресурсами.</p>
+              <div class="card__footer">
+                <span class="card__price">3 890 ₽</span>
+                <a href="#quick-order" class="btn btn--primary btn--sm" data-game="Космос: Перезагрузка">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="party">
+            <div class="card__image">
+              <img src="https://placehold.co/1200x600/3182ce/ffffff?text=Secret+Signal">
+            </div>
+            <div class="card__body">
+              <span style="font-size:11px; color:#a0aec0;">Вечеринка • 4–12 игроков • 25 мин</span>
+              <h2 class="card__title">Тайный сигнал</h2>
+              <p class="card__desc">Динамичная игра на ассоциации и блеф для большой компании. Правила объясняются за две минуты.</p>
+              <div class="card__footer">
+                <span class="card__price">1 990 ₽</span>
+                <a href="#quick-order" class="btn btn--primary btn--sm" data-game="Тайный сигнал">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="coop">
+            <div class="card__image">
+              <img src="https://placehold.co/1200x600/2b6cb0/ffffff?text=Lighthouse">
+            </div>
+            <div class="card__body">
+              <span style="font-size:11px; color:#a0aec0;">Кооператив • 2–5 игроков • 40 мин</span>
+              <h2 class="card__title">Хранители маяка</h2>
+              <p class="card__desc">Командное приключение на выживание во время шторма. Побеждают или проигрывают все игроки вместе.</p>
+              <div class="card__footer">
+                <span class="card__price">2 790 ₽</span>
+                <a href="#quick-order" class="btn btn--primary btn--sm" data-game="Хранители маяка">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="party">
+            <div class="card__image">
+              <img src="https://placehold.co/1200x600/2c5282/ffffff?text=Word+by+Word">
+            </div>
+            <div class="card__body">
+              <span style="font-size:11px; color:#a0aec0;">Филлеры • 3–8 игроков • 20 мин</span>
+              <h2 class="card__title">Слово за слово</h2>
+              <p class="card__desc">Быстрая карточная игра на реакцию и словарный запас, которую удобно взять в дорогу или кафе.</p>
+              <div class="card__footer">
+                <span class="card__price">1 290 ₽</span>
+                <a href="#quick-order" class="btn btn--primary btn--sm" data-game="Слово за слово">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="coop">
+            <div class="card__image">
+              <img src="https://placehold.co/1200x600/3182ce/ffffff?text=Old+Mansion">
+            </div>
+            <div class="card__body">
+              <span style="font-size:11px; color:#a0aec0;">Детектив • 1–6 игроков • 45 мин</span>
+              <h2 class="card__title">Тайна старого особняка</h2>
+              <p class="card__desc">Кооперативное расследование с карточками улик и нелинейным сюжетом для вечера в кругу друзей.</p>
+              <div class="card__footer">
+                <span class="card__price">3 190 ₽</span>
+                <a href="#quick-order" class="btn btn--primary btn--sm" data-game="Тайна старого особняка">Заказать</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="pricing">
+          <h2 class="section-title">Сравнение условий доставки</h2>
+          <table class="price-table" style="min-width: 680px;">
+            <thead>
+              <tr>
+                <th>Способ получения</th>
+                <th>Срок доставки</th>
+                <th>Стоимость</th>
+                <th>Условия упаковки</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Самовывоз из клуба</td>
+                <td>В день заказа</td>
+                <td>Бесплатно</td>
+                <td>Крафт-пакет</td>
+              </tr>
+              <tr>
+                <td>Пункты выдачи по РФ</td>
+                <td>2–4 дня</td>
+                <td>350 ₽</td>
+                <td>Воздушно-пузырчатая пленка и короб</td>
+              </tr>
+              <tr>
+                <td>Курьер до двери</td>
+                <td>1–2 дня</td>
+                <td>490 ₽</td>
+                <td>Усиленный короб с защитой углов</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="order" id="quick-order">
+      <div class="container">
+        <div class="order__box">
+          <h2 class="section-title">Быстрый заказ игры</h2>
+          <p class="order__desc">Укажите имя и телефон — подтвердим наличие за 5 минут.</p>
+          <form id="order-form">
+            <div class="form__group">
+              <input type="text" id="order-name" name="name" placeholder="Ваше имя" class="form__input" required>
+            </div>
+            <div class="form__group">
+              <input type="text" id="order-phone" name="phone" placeholder="Телефон" class="form__input" required>
+            </div>
+            <div class="form__group">
+              <textarea id="order-comment" name="comment" rows="3" placeholder="Комментарий" class="form__textarea"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Оформить заказ</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="index.html" class="logo logo--light">CraftGame</a>
+        <p class="footer__copy" style="font-size:11px; color:#718096;">© 2026 CraftGame. Учебный проект магазина настольных игр.</p>
+        <div class="socials">
+          <a href="https://vk.com" target="_blank" class="socials__link" style="font-size:11px;">ВКонтакте</a>
+          <a href="https://t.me" target="_blank" class="socials__link" style="font-size:11px;">Telegram</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__title">Скидка 10% за подписку на новинки</h3>
+        <form id="subscribe-form">
+          <div class="subscribe-form__row">
+            <input type="text" name="email" placeholder="Ваш e-mail" class="form__input" required>
+            <button type="submit" id="subscribe-btn" class="btn btn--primary">Подписаться</button>
+          </div>
+          <label class="checkbox-label" style="font-size:11px;">
+            <input type="checkbox" id="pdn-checkbox" required>
+            <span>Я согласен на обработку персональных данных</span>
+          </label>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
