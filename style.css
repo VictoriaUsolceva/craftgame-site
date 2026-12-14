@@ -433,7 +433,12 @@ a:hover {
   align-items: start;
 }
 
-/* Намеренный мелкий шрифт 12px для будущего мобильного аудита */
+.footer__desc {
+  font-size: 14px;
+  color: #cbd5e0;
+  margin-bottom: 14px;
+}
+
 .footer__copy {
   font-size: 12px;
   color: #a0aec0;
