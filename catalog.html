@@ -2,21 +2,94 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Каталог настольных игр — CraftGame</title>
+  <meta name="description" content="Полный каталог настольных игр CraftGame для компаний, семьи и новичков. Быстрый подбор по количеству игроков.">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .header__phone, .nav__link, .socials__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 0 8px;
+    }
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .filter-btn {
+      min-height: 48px;
+      padding: 10px 18px;
+      border: 1px solid var(--color-border);
+      background: var(--color-white);
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--color-text);
+      cursor: pointer;
+    }
+    .filter-btn--active, .filter-btn:hover {
+      background: var(--color-primary);
+      color: var(--color-white);
+      border-color: var(--color-primary);
+    }
+    .card__tag {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 6px;
+    }
+    .footer__copy {
+      font-size: 16px;
+      color: #cbd5e0;
+    }
+    .checkbox-label {
+      min-height: 48px;
+      font-size: 14px;
+    }
+    .checkbox-label input {
+      width: 20px;
+      height: 20px;
+    }
+    @media (max-width: 600px) {
+      .price-table { min-width: 0; display: block; }
+      .price-table thead { display: none; }
+      .price-table tbody, .price-table tr, .price-table td { display: block; width: 100%; }
+      .price-table tr {
+        margin-bottom: 16px;
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        background: var(--color-white);
+      }
+      .price-table td {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 16px;
+      }
+      .price-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: var(--color-text-muted);
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="header">
     <div class="container header__inner">
       <a href="index.html" class="logo">CraftGame</a>
-      <nav class="nav">
+      <nav class="nav" aria-label="Основное меню">
         <ul class="nav__list">
           <li><a href="index.html" class="nav__link">Главная</a></li>
           <li><a href="catalog.html" class="nav__link nav__link--active">Каталог</a></li>
           <li><a href="article.html" class="nav__link">Блог</a></li>
         </ul>
       </nav>
-      <span class="header__phone">+7 (495) 000-00-00</span>
+      <a href="tel:+74950000000" class="header__phone">+7 (495) 000-00-00</a>
     </div>
   </header>
 
@@ -24,22 +97,26 @@
     <section class="catalog">
       <div class="container">
         <h1 class="hero__title" style="text-align:left; margin-bottom:12px;">Каталог настольных игр</h1>
-        <p class="hero__subtitle" style="text-align:left; margin-bottom:24px;">Выберите жанр или размер компании — поможем оформить заказ.</p>
+        <p class="hero__subtitle" style="text-align:left; margin-bottom:24px;">Выберите жанр или размер компании — поможем оформить заказ в один клик.</p>
 
-        <div style="display:flex; gap:4px; margin-bottom:20px;">
-          <button type="button" class="filter-btn" data-filter="all" style="padding:2px 6px; font-size:11px;">Все игры (6)</button>
-          <button type="button" class="filter-btn" data-filter="party" style="padding:2px 6px; font-size:11px;">Для вечеринки</button>
-          <button type="button" class="filter-btn" data-filter="strategy" style="padding:2px 6px; font-size:11px;">Стратегии</button>
-          <button type="button" class="filter-btn" data-filter="coop" style="padding:2px 6px; font-size:11px;">Кооперативные</button>
+        <div class="filter-bar" role="group" aria-label="Фильтр по жанру">
+          <button type="button" class="filter-btn filter-btn--active" data-filter="all">Все игры (6)</button>
+          <button type="button" class="filter-btn" data-filter="party">Для вечеринки</button>
+          <button type="button" class="filter-btn" data-filter="strategy">Стратегии</button>
+          <button type="button" class="filter-btn" data-filter="coop">Кооперативные</button>
         </div>
 
         <div class="cards-grid" id="catalog-grid">
           <article class="card" data-category="strategy">
             <div class="card__image">
-              <img src="https://placehold.co/1200x600/2b6cb0/ffffff?text=Eldoria">
+              <svg width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Хроники Эльдории" style="width:100%; height:auto;">
+                <rect width="400" height="200" fill="#2b6cb0"/>
+                <circle cx="200" cy="100" r="54" fill="#90cdf4" opacity="0.35"/>
+                <text x="200" y="106" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Эльдория</text>
+              </svg>
             </div>
             <div class="card__body">
-              <span style="font-size:11px; color:#a0aec0;">Стратегия • 2–4 игрока • 60 мин</span>
+              <span class="card__tag">Стратегия • 2–4 игрока • 60 мин</span>
               <h2 class="card__title">Хроники Эльдории</h2>
               <p class="card__desc">Эпическая фэнтези-стратегия с контролем территорий, прокачкой героев и асимметричными фракциями.</p>
               <div class="card__footer">
@@ -51,10 +128,14 @@
 
           <article class="card" data-category="strategy">
             <div class="card__image">
-              <img src="https://placehold.co/1200x600/2c5282/ffffff?text=Cosmos">
+              <svg width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Космос: Перезагрузка" style="width:100%; height:auto;">
+                <rect width="400" height="200" fill="#2c5282"/>
+                <circle cx="200" cy="100" r="54" fill="#63b3ed" opacity="0.35"/>
+                <text x="200" y="106" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Космос</text>
+              </svg>
             </div>
             <div class="card__body">
-              <span style="font-size:11px; color:#a0aec0;">Еврогейм • 1–5 игроков • 50 мин</span>
+              <span class="card__tag">Еврогейм • 1–5 игроков • 50 мин</span>
               <h2 class="card__title">Космос: Перезагрузка</h2>
               <p class="card__desc">Экономическая игра о колонизации экзопланет. Стройте орбитальные станции и управляйте ресурсами.</p>
               <div class="card__footer">
@@ -66,10 +147,14 @@
 
           <article class="card" data-category="party">
             <div class="card__image">
-              <img src="https://placehold.co/1200x600/3182ce/ffffff?text=Secret+Signal">
+              <svg width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Тайный сигнал" style="width:100%; height:auto;">
+                <rect width="400" height="200" fill="#3182ce"/>
+                <circle cx="200" cy="100" r="54" fill="#bee3f8" opacity="0.35"/>
+                <text x="200" y="106" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Тайный сигнал</text>
+              </svg>
             </div>
             <div class="card__body">
-              <span style="font-size:11px; color:#a0aec0;">Вечеринка • 4–12 игроков • 25 мин</span>
+              <span class="card__tag">Вечеринка • 4–12 игроков • 25 мин</span>
               <h2 class="card__title">Тайный сигнал</h2>
               <p class="card__desc">Динамичная игра на ассоциации и блеф для большой компании. Правила объясняются за две минуты.</p>
               <div class="card__footer">
@@ -81,10 +166,14 @@
 
           <article class="card" data-category="coop">
             <div class="card__image">
-              <img src="https://placehold.co/1200x600/2b6cb0/ffffff?text=Lighthouse">
+              <svg width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Хранители маяка" style="width:100%; height:auto;">
+                <rect width="400" height="200" fill="#2b6cb0"/>
+                <rect x="160" y="55" width="80" height="90" rx="12" fill="#90cdf4" opacity="0.35"/>
+                <text x="200" y="106" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Маяк</text>
+              </svg>
             </div>
             <div class="card__body">
-              <span style="font-size:11px; color:#a0aec0;">Кооператив • 2–5 игроков • 40 мин</span>
+              <span class="card__tag">Кооператив • 2–5 игроков • 40 мин</span>
               <h2 class="card__title">Хранители маяка</h2>
               <p class="card__desc">Командное приключение на выживание во время шторма. Побеждают или проигрывают все игроки вместе.</p>
               <div class="card__footer">
@@ -96,10 +185,14 @@
 
           <article class="card" data-category="party">
             <div class="card__image">
-              <img src="https://placehold.co/1200x600/2c5282/ffffff?text=Word+by+Word">
+              <svg width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Слово за слово" style="width:100%; height:auto;">
+                <rect width="400" height="200" fill="#2c5282"/>
+                <rect x="160" y="55" width="80" height="90" rx="12" fill="#63b3ed" opacity="0.35"/>
+                <text x="200" y="106" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Слово за слово</text>
+              </svg>
             </div>
             <div class="card__body">
-              <span style="font-size:11px; color:#a0aec0;">Филлеры • 3–8 игроков • 20 мин</span>
+              <span class="card__tag">Филлеры • 3–8 игроков • 20 мин</span>
               <h2 class="card__title">Слово за слово</h2>
               <p class="card__desc">Быстрая карточная игра на реакцию и словарный запас, которую удобно взять в дорогу или кафе.</p>
               <div class="card__footer">
@@ -111,10 +204,14 @@
 
           <article class="card" data-category="coop">
             <div class="card__image">
-              <img src="https://placehold.co/1200x600/3182ce/ffffff?text=Old+Mansion">
+              <svg width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Тайна старого особняка" style="width:100%; height:auto;">
+                <rect width="400" height="200" fill="#3182ce"/>
+                <rect x="160" y="55" width="80" height="90" rx="12" fill="#bee3f8" opacity="0.35"/>
+                <text x="200" y="106" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Особняк</text>
+              </svg>
             </div>
             <div class="card__body">
-              <span style="font-size:11px; color:#a0aec0;">Детектив • 1–6 игроков • 45 мин</span>
+              <span class="card__tag">Детектив • 1–6 игроков • 45 мин</span>
               <h2 class="card__title">Тайна старого особняка</h2>
               <p class="card__desc">Кооперативное расследование с карточками улик и нелинейным сюжетом для вечера в кругу друзей.</p>
               <div class="card__footer">
@@ -127,36 +224,38 @@
 
         <div class="pricing">
           <h2 class="section-title">Сравнение условий доставки</h2>
-          <table class="price-table" style="min-width: 680px;">
-            <thead>
-              <tr>
-                <th>Способ получения</th>
-                <th>Срок доставки</th>
-                <th>Стоимость</th>
-                <th>Условия упаковки</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Самовывоз из клуба</td>
-                <td>В день заказа</td>
-                <td>Бесплатно</td>
-                <td>Крафт-пакет</td>
-              </tr>
-              <tr>
-                <td>Пункты выдачи по РФ</td>
-                <td>2–4 дня</td>
-                <td>350 ₽</td>
-                <td>Воздушно-пузырчатая пленка и короб</td>
-              </tr>
-              <tr>
-                <td>Курьер до двери</td>
-                <td>1–2 дня</td>
-                <td>490 ₽</td>
-                <td>Усиленный короб с защитой углов</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="table-wrapper">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Способ получения</th>
+                  <th>Срок доставки</th>
+                  <th>Стоимость</th>
+                  <th>Условия упаковки</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Способ">Самовывоз из клуба</td>
+                  <td data-label="Срок">В день заказа</td>
+                  <td data-label="Стоимость">Бесплатно</td>
+                  <td data-label="Упаковка">Крафт-пакет</td>
+                </tr>
+                <tr>
+                  <td data-label="Способ">Пункты выдачи по РФ</td>
+                  <td data-label="Срок">2–4 дня</td>
+                  <td data-label="Стоимость">350 ₽</td>
+                  <td data-label="Упаковка">Воздушно-пузырчатая пленка и короб</td>
+                </tr>
+                <tr>
+                  <td data-label="Способ">Курьер до двери</td>
+                  <td data-label="Срок">1–2 дня</td>
+                  <td data-label="Стоимость">490 ₽</td>
+                  <td data-label="Упаковка">Усиленный короб с защитой углов</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
@@ -168,13 +267,16 @@
           <p class="order__desc">Укажите имя и телефон — подтвердим наличие за 5 минут.</p>
           <form id="order-form">
             <div class="form__group">
-              <input type="text" id="order-name" name="name" placeholder="Ваше имя" class="form__input" required>
+              <label for="order-name" class="form__label">Ваше имя *</label>
+              <input type="text" id="order-name" name="name" autocomplete="name" class="form__input" required>
             </div>
             <div class="form__group">
-              <input type="text" id="order-phone" name="phone" placeholder="Телефон" class="form__input" required>
+              <label for="order-phone" class="form__label">Телефон *</label>
+              <input type="tel" id="order-phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" class="form__input" required>
             </div>
             <div class="form__group">
-              <textarea id="order-comment" name="comment" rows="3" placeholder="Комментарий" class="form__textarea"></textarea>
+              <label for="order-comment" class="form__label">Выбранная игра или комментарий</label>
+              <textarea id="order-comment" name="comment" rows="3" class="form__textarea"></textarea>
             </div>
             <button type="submit" class="btn btn--primary btn--full">Оформить заказ</button>
           </form>
@@ -187,20 +289,20 @@
     <div class="container footer__inner">
       <div>
         <a href="index.html" class="logo logo--light">CraftGame</a>
-        <p class="footer__copy" style="font-size:11px; color:#718096;">© 2026 CraftGame. Учебный проект магазина настольных игр.</p>
+        <p class="footer__copy">© 2026 CraftGame. Учебный проект магазина настольных игр.</p>
         <div class="socials">
-          <a href="https://vk.com" target="_blank" class="socials__link" style="font-size:11px;">ВКонтакте</a>
-          <a href="https://t.me" target="_blank" class="socials__link" style="font-size:11px;">Telegram</a>
+          <a href="https://vk.com" target="_blank" rel="noopener noreferrer" class="socials__link">ВКонтакте</a>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="socials__link">Telegram</a>
         </div>
       </div>
       <div>
         <h3 class="footer__title">Скидка 10% за подписку на новинки</h3>
         <form id="subscribe-form">
           <div class="subscribe-form__row">
-            <input type="text" name="email" placeholder="Ваш e-mail" class="form__input" required>
+            <input type="email" name="email" autocomplete="email" placeholder="Ваш e-mail" aria-label="Ваш e-mail" class="form__input" required>
             <button type="submit" id="subscribe-btn" class="btn btn--primary">Подписаться</button>
           </div>
-          <label class="checkbox-label" style="font-size:11px;">
+          <label class="checkbox-label">
             <input type="checkbox" id="pdn-checkbox" required>
             <span>Я согласен на обработку персональных данных</span>
           </label>
@@ -210,5 +312,17 @@
   </footer>
 
   <script src="script.js"></script>
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('filter-btn--active'));
+        btn.classList.add('filter-btn--active');
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('#catalog-grid .card').forEach(card => {
+          card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
 </body>
 </html>
